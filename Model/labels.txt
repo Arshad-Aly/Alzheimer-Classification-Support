@@ -1,0 +1,4 @@
+0 Mild Dementia
+1 Moderate Dementia
+2 Not Demented
+3 Very Mild Demented
